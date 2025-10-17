@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "worldgentesting",
+  "version": "${version}",
+  "name": "WorldGenTesting",
+  "description": "Simplistic Heather plant addition",
+  "license": "Apache-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.worldgentesting.CustomWorldGenTesting"
+    ],
+    "client": [
+      "com.worldgentesting.WorldGenTestingClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric": "*",
+    "minecraft": ">=1.21.0",
+    "java": ">=21"
+  }
+}
